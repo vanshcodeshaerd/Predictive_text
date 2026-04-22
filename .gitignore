@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Local data artifacts
+data/*.pkl
+user_profiles.json
+
+# IDE/system
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
